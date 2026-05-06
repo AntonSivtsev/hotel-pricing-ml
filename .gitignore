@@ -1,0 +1,7 @@
+data/
+*.xlsx
+__pycache__/
+*.pyc
+.env
+logs/*
+!logs/.gitkeep
