@@ -77,11 +77,13 @@ hotel-pricing-ml/
 │   ├── train.py
 │   ├── optimize.py
 │   ├── channel_manager.py
+│   ├── logger.py
+│   ├── plot_results.py
 │
 ├── logs/
-│   └── run.log
 │
 ├── run.py
+├── .gitignore
 ├── requirements.txt
 └── README.md
 Run
